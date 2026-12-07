@@ -1,7 +1,7 @@
 # Usage stats
 
 Transfers that carry the public `stablehops` tag, counted from public chain data.
-Generated 2026-12-06T14:33:30.188Z. Counting starts 2026-11-16; nothing earlier carries the tag.
+Generated 2026-12-07T17:03:04.262Z. Counting starts 2026-11-16; nothing earlier carries the tag.
 
 |  |  |
 | --- | --- |
@@ -26,32 +26,32 @@ caught up by a later run; its transfers are missing from the totals until then.
 
 | Chain | Status | Scanned through | Note |
 | --- | --- | --- | --- |
-| Base | ok | 2026-12-06T14:08:30.000Z |  |
-| Ethereum | ok | 2026-12-06T14:08:23.000Z |  |
-| Solana | ok | 2026-12-06T14:23:32.528Z |  |
-| Arbitrum | behind | 2026-12-02T02:55:40.000Z |  |
-| Avalanche | ok | 2026-12-06T14:08:29.000Z |  |
-| OP Mainnet | ok | 2026-12-06T14:08:29.000Z |  |
-| Polygon PoS | ok | 2026-12-06T14:08:29.000Z |  |
-| Unichain | ok | 2026-12-06T14:08:28.000Z |  |
-| Linea | ok | 2026-12-06T14:08:56.000Z |  |
-| World Chain | ok | 2026-12-06T14:08:29.000Z |  |
-| Ink | ok | 2026-12-06T14:08:29.000Z |  |
-| Sonic | ok | 2026-12-06T14:10:32.000Z |  |
-| Monad | ok | 2026-12-06T14:08:28.000Z |  |
-| Sei | error | never | requested height 247109695 has been pruned; earliest available is 247259999 |
-| HyperEVM | ok | 2026-12-06T14:08:29.000Z |  |
-| Injective | ok | 2026-12-06T14:08:29.000Z |  |
-| Cronos | ok | 2026-12-06T14:08:24.000Z |  |
-| Plasma | ok | 2026-12-06T14:08:30.000Z |  |
-| Plume | ok | 2026-12-06T14:08:28.000Z |  |
+| Base | error | 2026-12-07T09:48:50.000Z | request limit reached |
+| Ethereum | ok | 2026-12-07T16:41:59.000Z |  |
+| Solana | ok | 2026-12-07T16:57:17.258Z |  |
+| Arbitrum | error | never | HTTP 429 from arb1.arbitrum.io |
+| Avalanche | ok | 2026-12-07T16:42:00.000Z |  |
+| OP Mainnet | ok | 2026-12-07T16:42:13.000Z |  |
+| Polygon PoS | ok | 2026-12-07T16:42:15.000Z |  |
+| Unichain | ok | 2026-12-07T16:42:13.000Z |  |
+| Linea | ok | 2026-12-07T16:41:33.000Z |  |
+| World Chain | ok | 2026-12-07T16:42:15.000Z |  |
+| Ink | ok | 2026-12-07T16:42:14.000Z |  |
+| Sonic | ok | 2026-12-07T16:41:53.000Z |  |
+| Monad | ok | 2026-12-07T16:42:14.000Z |  |
+| Sei | ok | 2026-12-07T16:42:14.000Z |  |
+| HyperEVM | ok | 2026-12-07T16:42:14.000Z |  |
+| Injective | ok | 2026-12-07T16:42:14.000Z |  |
+| Cronos | ok | 2026-12-07T16:42:15.000Z |  |
+| Plasma | ok | 2026-12-07T16:42:15.000Z |  |
+| Plume | ok | 2026-12-07T16:42:14.000Z |  |
 | Codex | error | never | HTTP 429 from rpc.codex.xyz |
-| Morph | ok | 2026-12-06T14:07:30.000Z |  |
-| EDGE | ok | 2026-12-06T12:21:19.000Z |  |
-| Pharos | ok | 2026-12-06T14:08:33.000Z |  |
-| XDC | ok | 2026-12-06T14:05:01.000Z |  |
-| X Layer | ok | 2026-12-06T14:08:30.000Z |  |
-| Stellar | ok | 2026-12-06T14:23:56.498Z |  |
+| Morph | ok | 2026-12-07T16:41:58.000Z |  |
+| EDGE | ok | 2026-12-07T14:52:15.000Z |  |
+| Pharos | ok | 2026-12-07T16:42:03.000Z |  |
+| XDC | ok | 2026-12-07T16:41:56.000Z |  |
+| X Layer | ok | 2026-12-07T16:42:15.000Z |  |
+| Stellar | ok | 2026-12-07T16:57:42.600Z |  |
 
 ## Gaps
 
