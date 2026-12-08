@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T17:03:04.262Z",
+  "generatedAt": "2026-12-08T16:50:25.898Z",
   "since": "2026-11-16",
   "tag": "stablehops",
   "totals": {
@@ -21,19 +21,18 @@
   "coverage": [
     {
       "chain": "base",
-      "status": "error",
-      "through": "2026-12-07T09:48:50.000Z",
-      "note": "request limit reached"
+      "status": "ok",
+      "through": "2026-12-08T16:25:25.000Z"
     },
     {
       "chain": "ethereum",
       "status": "ok",
-      "through": "2026-12-07T16:41:59.000Z"
+      "through": "2026-12-08T16:25:11.000Z"
     },
     {
       "chain": "solana",
       "status": "ok",
-      "through": "2026-12-07T16:57:17.258Z"
+      "through": "2026-12-08T16:40:28.421Z"
     },
     {
       "chain": "arbitrum",
@@ -44,77 +43,77 @@
     {
       "chain": "avalanche",
       "status": "ok",
-      "through": "2026-12-07T16:42:00.000Z"
+      "through": "2026-12-08T16:25:30.000Z"
     },
     {
       "chain": "op",
       "status": "ok",
-      "through": "2026-12-07T16:42:13.000Z"
+      "through": "2026-12-08T16:25:25.000Z"
     },
     {
       "chain": "polygon",
       "status": "ok",
-      "through": "2026-12-07T16:42:15.000Z"
+      "through": "2026-12-08T16:25:24.000Z"
     },
     {
       "chain": "unichain",
       "status": "ok",
-      "through": "2026-12-07T16:42:13.000Z"
+      "through": "2026-12-08T16:25:25.000Z"
     },
     {
       "chain": "linea",
       "status": "ok",
-      "through": "2026-12-07T16:41:33.000Z"
+      "through": "2026-12-08T16:22:43.000Z"
     },
     {
       "chain": "worldchain",
       "status": "ok",
-      "through": "2026-12-07T16:42:15.000Z"
+      "through": "2026-12-08T16:25:25.000Z"
     },
     {
       "chain": "ink",
       "status": "ok",
-      "through": "2026-12-07T16:42:14.000Z"
+      "through": "2026-12-08T16:25:24.000Z"
     },
     {
       "chain": "sonic",
       "status": "ok",
-      "through": "2026-12-07T16:41:53.000Z"
+      "through": "2026-12-08T16:21:43.000Z"
     },
     {
       "chain": "monad",
       "status": "ok",
-      "through": "2026-12-07T16:42:14.000Z"
+      "through": "2026-12-08T16:25:24.000Z"
     },
     {
       "chain": "sei",
       "status": "ok",
-      "through": "2026-12-07T16:42:14.000Z"
+      "through": "2026-12-08T16:25:26.000Z"
     },
     {
       "chain": "hyperevm",
       "status": "ok",
-      "through": "2026-12-07T16:42:14.000Z"
+      "through": "2026-12-08T16:25:24.000Z"
     },
     {
       "chain": "injective",
       "status": "ok",
-      "through": "2026-12-07T16:42:14.000Z"
+      "through": "2026-12-08T16:25:24.000Z"
     },
     {
       "chain": "cronos",
       "status": "ok",
-      "through": "2026-12-07T16:42:15.000Z"
+      "through": "2026-12-08T16:25:25.000Z"
     },
     {
       "chain": "plasma",
       "status": "ok",
-      "through": "2026-12-07T16:42:15.000Z"
+      "through": "2026-12-08T16:25:25.000Z"
     },
     {
       "chain": "plume",
       "status": "ok",
-      "through": "2026-12-07T16:42:14.000Z"
+      "through": "2026-12-08T16:25:25.000Z"
     },
     {
       "chain": "codex",
@@ -125,32 +124,32 @@
     {
       "chain": "morph",
       "status": "ok",
-      "through": "2026-12-07T16:41:58.000Z"
+      "through": "2026-12-08T16:24:17.000Z"
     },
     {
       "chain": "edge",
       "status": "ok",
-      "through": "2026-12-07T14:52:15.000Z"
+      "through": "2026-12-08T14:31:16.000Z"
     },
     {
       "chain": "pharos",
       "status": "ok",
-      "through": "2026-12-07T16:42:03.000Z"
+      "through": "2026-12-08T16:25:03.000Z"
     },
     {
       "chain": "xdc",
       "status": "ok",
-      "through": "2026-12-07T16:41:56.000Z"
+      "through": "2026-12-08T16:27:14.000Z"
     },
     {
       "chain": "xlayer",
       "status": "ok",
-      "through": "2026-12-07T16:42:15.000Z"
+      "through": "2026-12-08T16:25:26.000Z"
     },
     {
       "chain": "stellar",
       "status": "ok",
-      "through": "2026-12-07T16:57:42.600Z"
+      "through": "2026-12-08T16:40:58.848Z"
     }
   ],
   "gaps": []
