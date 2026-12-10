@@ -1,7 +1,7 @@
 # Usage stats
 
 Transfers that carry the public `stablehops` tag, counted from public chain data.
-Generated 2026-12-09T18:59:39.752Z. Counting starts 2026-11-16; nothing earlier carries the tag.
+Generated 2026-12-10T20:55:06.800Z. Counting starts 2026-11-16; nothing earlier carries the tag.
 
 |  |  |
 | --- | --- |
@@ -26,32 +26,32 @@ caught up by a later run; its transfers are missing from the totals until then.
 
 | Chain | Status | Scanned through | Note |
 | --- | --- | --- | --- |
-| Base | ok | 2026-12-09T18:40:58.000Z |  |
-| Ethereum | ok | 2026-12-09T18:40:47.000Z |  |
-| Solana | ok | 2026-12-09T18:56:01.394Z |  |
+| Base | ok | 2026-12-10T20:36:17.000Z |  |
+| Ethereum | ok | 2026-12-10T20:36:11.000Z |  |
+| Solana | ok | 2026-12-10T20:51:21.285Z |  |
 | Arbitrum | error | never | HTTP 429 from arb1.arbitrum.io |
-| Avalanche | ok | 2026-12-09T18:40:47.000Z |  |
-| OP Mainnet | ok | 2026-12-09T18:40:57.000Z |  |
-| Polygon PoS | ok | 2026-12-09T18:40:57.000Z |  |
-| Unichain | ok | 2026-12-09T18:40:57.000Z |  |
-| Linea | ok | 2026-12-09T18:39:58.000Z |  |
-| World Chain | ok | 2026-12-09T18:40:57.000Z |  |
-| Ink | ok | 2026-12-09T18:40:58.000Z |  |
-| Sonic | ok | 2026-12-09T18:41:43.000Z |  |
-| Monad | ok | 2026-12-09T18:40:58.000Z |  |
-| Sei | ok | 2026-12-09T18:40:57.000Z |  |
-| HyperEVM | ok | 2026-12-09T18:40:59.000Z |  |
-| Injective | ok | 2026-12-09T18:40:57.000Z |  |
-| Cronos | error | never | block 110918105 was not returned |
-| Plasma | ok | 2026-12-09T18:40:59.000Z |  |
-| Plume | ok | 2026-12-09T18:40:58.000Z |  |
-| Codex | ok | 2026-12-09T18:40:59.000Z |  |
-| Morph | ok | 2026-12-09T18:40:31.000Z |  |
-| EDGE | ok | 2026-12-09T16:58:36.000Z |  |
-| Pharos | ok | 2026-12-09T18:41:02.000Z |  |
-| XDC | ok | 2026-12-09T18:45:00.000Z |  |
-| X Layer | ok | 2026-12-09T18:40:59.000Z |  |
-| Stellar | ok | 2026-12-09T18:56:39.890Z |  |
+| Avalanche | ok | 2026-12-10T20:35:48.000Z |  |
+| OP Mainnet | ok | 2026-12-10T20:36:17.000Z |  |
+| Polygon PoS | ok | 2026-12-10T20:36:17.000Z |  |
+| Unichain | ok | 2026-12-10T20:36:17.000Z |  |
+| Linea | ok | 2026-12-10T20:35:18.000Z |  |
+| World Chain | ok | 2026-12-10T20:36:17.000Z |  |
+| Ink | ok | 2026-12-10T20:36:17.000Z |  |
+| Sonic | ok | 2026-12-10T20:36:16.000Z |  |
+| Monad | ok | 2026-12-10T20:36:17.000Z |  |
+| Sei | ok | 2026-12-10T20:36:17.000Z |  |
+| HyperEVM | ok | 2026-12-10T20:36:17.000Z |  |
+| Injective | ok | 2026-12-10T20:36:15.000Z |  |
+| Cronos | ok | 2026-12-10T20:36:16.000Z |  |
+| Plasma | ok | 2026-12-10T20:36:17.000Z |  |
+| Plume | ok | 2026-12-10T20:36:19.000Z |  |
+| Codex | ok | 2026-12-10T20:36:17.000Z |  |
+| Morph | ok | 2026-12-10T20:36:09.000Z |  |
+| EDGE | ok | 2026-12-10T19:07:31.000Z |  |
+| Pharos | ok | 2026-12-10T20:36:18.000Z |  |
+| XDC | ok | 2026-12-10T20:37:31.000Z |  |
+| X Layer | ok | 2026-12-10T20:36:18.000Z |  |
+| Stellar | ok | 2026-12-10T20:52:13.941Z |  |
 
 ## Gaps
 
