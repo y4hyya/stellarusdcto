@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T16:02:12.372Z",
+  "generatedAt": "2026-12-17T11:49:37.294Z",
   "since": "2026-11-16",
   "tag": "stablehops",
   "totals": {
@@ -22,134 +22,132 @@
     {
       "chain": "base",
       "status": "ok",
-      "through": "2026-12-16T15:42:08.000Z"
+      "through": "2026-12-17T11:24:37.000Z"
     },
     {
       "chain": "ethereum",
       "status": "ok",
-      "through": "2026-12-16T15:41:59.000Z"
+      "through": "2026-12-17T11:24:23.000Z"
     },
     {
       "chain": "solana",
       "status": "ok",
-      "through": "2026-12-16T15:57:09.754Z"
+      "through": "2026-12-17T11:39:39.159Z"
     },
     {
       "chain": "arbitrum",
-      "status": "error",
-      "through": null,
-      "note": "HTTP 429 from arb1.arbitrum.io"
+      "status": "behind",
+      "through": "2026-12-05T13:45:21.000Z"
     },
     {
       "chain": "avalanche",
       "status": "ok",
-      "through": "2026-12-16T15:41:50.000Z"
+      "through": "2026-12-17T11:24:13.000Z"
     },
     {
       "chain": "op",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:37.000Z"
     },
     {
       "chain": "polygon",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:36.000Z"
     },
     {
       "chain": "unichain",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:36.000Z"
     },
     {
       "chain": "linea",
       "status": "ok",
-      "through": "2026-12-16T15:43:08.000Z"
+      "through": "2026-12-17T11:24:47.000Z"
     },
     {
       "chain": "worldchain",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:37.000Z"
     },
     {
       "chain": "ink",
       "status": "ok",
-      "through": "2026-12-16T15:42:06.000Z"
+      "through": "2026-12-17T11:24:36.000Z"
     },
     {
       "chain": "sonic",
       "status": "ok",
-      "through": "2026-12-16T15:43:07.000Z"
+      "through": "2026-12-17T11:26:05.000Z"
     },
     {
       "chain": "monad",
       "status": "ok",
-      "through": "2026-12-16T15:42:08.000Z"
+      "through": "2026-12-17T11:24:36.000Z"
     },
     {
       "chain": "sei",
-      "status": "error",
-      "through": null,
-      "note": "requested height 249016745 has been pruned; earliest available is 249117999"
+      "status": "ok",
+      "through": "2026-12-17T11:24:37.000Z"
     },
     {
       "chain": "hyperevm",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:36.000Z"
     },
     {
       "chain": "injective",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:36.000Z"
     },
     {
       "chain": "cronos",
       "status": "ok",
-      "through": "2026-12-16T15:42:02.000Z"
+      "through": "2026-12-17T11:24:37.000Z"
     },
     {
       "chain": "plasma",
       "status": "ok",
-      "through": "2026-12-16T15:42:08.000Z"
+      "through": "2026-12-17T11:24:37.000Z"
     },
     {
       "chain": "plume",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:38.000Z"
     },
     {
       "chain": "codex",
       "status": "ok",
-      "through": "2026-12-16T15:42:07.000Z"
+      "through": "2026-12-17T11:24:37.000Z"
     },
     {
       "chain": "morph",
       "status": "ok",
-      "through": "2026-12-16T15:41:36.000Z"
+      "through": "2026-12-17T11:23:37.000Z"
     },
     {
       "chain": "edge",
       "status": "ok",
-      "through": "2026-12-16T13:54:48.000Z"
+      "through": "2026-12-17T09:36:29.000Z"
     },
     {
       "chain": "pharos",
       "status": "ok",
-      "through": "2026-12-16T15:41:39.000Z"
+      "through": "2026-12-17T11:24:48.000Z"
     },
     {
       "chain": "xdc",
       "status": "ok",
-      "through": "2026-12-16T15:37:18.000Z"
+      "through": "2026-12-17T11:00:25.000Z"
     },
     {
       "chain": "xlayer",
       "status": "ok",
-      "through": "2026-12-16T15:42:08.000Z"
+      "through": "2026-12-17T11:24:38.000Z"
     },
     {
       "chain": "stellar",
       "status": "ok",
-      "through": "2026-12-16T15:57:25.331Z"
+      "through": "2026-12-17T11:40:06.951Z"
     }
   ],
   "gaps": []
