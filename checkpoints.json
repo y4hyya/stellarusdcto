@@ -1,164 +1,166 @@
 {
   "evm": {
-    "linea": "32997596",
-    "plume": "114867778",
-    "edge": "901645",
-    "morph": "31998480",
-    "plasma": "41307746",
-    "hyperevm": "54927423",
-    "sonic": "84650007",
-    "unichain": "67535896",
-    "xdc": "110760422",
-    "sei": "250938309",
-    "op": "161342739",
-    "ink": "64785845",
-    "injective": "197690636",
-    "avalanche": "104135275",
-    "polygon": "99719149",
-    "cronos": "114115424",
-    "worldchain": "39474308",
-    "ethereum": "26714208",
-    "monad": "134145940",
-    "base": "75469402",
-    "pharos": "26617449",
-    "arbitrum": "531850494",
-    "xlayer": "79515221",
-    "codex": "34693095"
+    "linea": "33006624",
+    "plume": "115087370",
+    "edge": "902409",
+    "morph": "32045023",
+    "plasma": "41394569",
+    "hyperevm": "55015693",
+    "sonic": "84686650",
+    "unichain": "67622719",
+    "xdc": "110785464",
+    "sei": "251123954",
+    "op": "161386151",
+    "ink": "64872669",
+    "injective": "197834616",
+    "avalanche": "104209272",
+    "polygon": "99777031",
+    "cronos": "114287643",
+    "worldchain": "39517720",
+    "ethereum": "26721380",
+    "monad": "134433763",
+    "base": "75903524",
+    "pharos": "26703764",
+    "arbitrum": "532040894",
+    "xlayer": "79602045",
+    "codex": "34727442"
   },
   "solana": {
-    "signature": "49LYmT5nYPoUGchcRAMzRSswEQLRtuU67TWg1A6D8SNntEcRVneauwXXCNwBW5iE11Vqr8fPv4LTa3B7ERpJGuBt"
+    "signature": "32vnVaw7a9UvMMTmEwQx2r6io5ZKyuMzNAQmbR9UvKFGWZgKAmUWgdabsxNbjE5Sriwuup3ZBaLNhcAhrQmapbv"
   },
-  "stellar": 66198743,
+  "stellar": 66216105,
   "coverage": {
     "linea": {
       "chain": "linea",
       "status": "ok",
-      "through": "2026-12-26T11:26:28.000Z"
+      "through": "2026-12-27T11:34:34.000Z"
     },
     "solana": {
       "chain": "solana",
       "status": "ok",
-      "through": "2026-12-26T11:39:18.695Z"
+      "through": "2026-12-27T11:46:23.902Z"
     },
     "plume": {
       "chain": "plume",
       "status": "ok",
-      "through": "2026-12-26T11:24:15.000Z"
+      "through": "2026-12-27T11:31:20.000Z"
     },
     "edge": {
       "chain": "edge",
       "status": "ok",
-      "through": "2026-12-26T09:36:09.000Z"
+      "through": "2026-12-27T09:39:07.000Z"
     },
     "morph": {
       "chain": "morph",
       "status": "ok",
-      "through": "2026-12-26T11:23:46.000Z"
+      "through": "2026-12-27T11:31:36.000Z"
     },
     "plasma": {
       "chain": "plasma",
       "status": "ok",
-      "through": "2026-12-26T11:24:17.000Z"
+      "through": "2026-12-27T11:31:20.000Z"
     },
     "hyperevm": {
       "chain": "hyperevm",
       "status": "ok",
-      "through": "2026-12-26T11:24:16.000Z"
+      "through": "2026-12-27T11:31:19.000Z"
     },
     "sonic": {
       "chain": "sonic",
       "status": "ok",
-      "through": "2026-12-26T11:23:33.000Z"
+      "through": "2026-12-27T11:31:41.000Z"
     },
     "unichain": {
       "chain": "unichain",
       "status": "ok",
-      "through": "2026-12-26T11:24:15.000Z"
+      "through": "2026-12-27T11:31:18.000Z"
     },
     "xdc": {
       "chain": "xdc",
       "status": "ok",
-      "through": "2026-12-26T11:19:50.000Z"
+      "through": "2026-12-27T11:30:48.000Z"
     },
     "sei": {
       "chain": "sei",
       "status": "ok",
-      "through": "2026-12-26T11:24:15.000Z"
+      "through": "2026-12-27T11:31:20.000Z"
     },
     "op": {
       "chain": "op",
       "status": "ok",
-      "through": "2026-12-26T11:24:15.000Z"
+      "through": "2026-12-27T11:31:19.000Z"
     },
     "ink": {
       "chain": "ink",
       "status": "ok",
-      "through": "2026-12-26T11:24:16.000Z"
+      "through": "2026-12-27T11:31:20.000Z"
     },
     "injective": {
       "chain": "injective",
       "status": "ok",
-      "through": "2026-12-26T11:24:16.000Z"
+      "through": "2026-12-27T11:31:20.000Z"
     },
     "avalanche": {
       "chain": "avalanche",
       "status": "ok",
-      "through": "2026-12-26T11:23:54.000Z"
+      "through": "2026-12-27T11:31:09.000Z"
     },
     "polygon": {
       "chain": "polygon",
       "status": "ok",
-      "through": "2026-12-26T11:24:16.000Z"
+      "through": "2026-12-27T11:31:19.000Z"
     },
     "cronos": {
       "chain": "cronos",
       "status": "ok",
-      "through": "2026-12-26T11:24:15.000Z"
+      "through": "2026-12-27T11:31:15.000Z"
     },
     "worldchain": {
       "chain": "worldchain",
       "status": "ok",
-      "through": "2026-12-26T11:24:15.000Z"
+      "through": "2026-12-27T11:31:19.000Z"
     },
     "stellar": {
       "chain": "stellar",
       "status": "ok",
-      "through": "2026-12-26T11:39:42.433Z"
+      "through": "2026-12-27T11:46:53.430Z"
     },
     "ethereum": {
       "chain": "ethereum",
       "status": "ok",
-      "through": "2026-12-26T11:24:11.000Z"
+      "through": "2026-12-27T11:30:59.000Z"
     },
     "monad": {
       "chain": "monad",
       "status": "ok",
-      "through": "2026-12-26T11:24:16.000Z"
+      "through": "2026-12-27T11:31:19.000Z"
     },
     "base": {
       "chain": "base",
       "status": "ok",
-      "through": "2026-12-26T11:24:16.000Z"
+      "through": "2026-12-27T11:31:20.000Z"
     },
     "pharos": {
       "chain": "pharos",
       "status": "ok",
-      "through": "2026-12-26T11:24:35.000Z"
+      "through": "2026-12-27T11:30:17.000Z"
     },
     "arbitrum": {
       "chain": "arbitrum",
-      "status": "behind",
-      "through": "2026-12-09T21:46:14.000Z"
+      "status": "error",
+      "through": null,
+      "note": "HTTP 429 from arb1.arbitrum.io"
     },
     "xlayer": {
       "chain": "xlayer",
       "status": "ok",
-      "through": "2026-12-26T11:24:17.000Z"
+      "through": "2026-12-27T11:31:21.000Z"
     },
     "codex": {
       "chain": "codex",
-      "status": "ok",
-      "through": "2026-12-26T11:24:17.000Z"
+      "status": "error",
+      "through": null,
+      "note": "HTTP 429 from rpc.codex.xyz"
     }
   },
   "gaps": []
