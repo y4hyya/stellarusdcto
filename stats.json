@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T14:22:46.351Z",
+  "generatedAt": "2026-12-29T13:39:45.357Z",
   "since": "2026-11-16",
   "tag": "stablehops",
   "totals": {
@@ -22,133 +22,133 @@
     {
       "chain": "base",
       "status": "ok",
-      "through": "2026-12-28T13:57:46.000Z"
+      "through": "2026-12-29T13:14:45.000Z"
     },
     {
       "chain": "ethereum",
       "status": "ok",
-      "through": "2026-12-28T13:57:35.000Z"
+      "through": "2026-12-29T13:14:35.000Z"
     },
     {
       "chain": "solana",
       "status": "ok",
-      "through": "2026-12-28T14:13:05.329Z"
+      "through": "2026-12-29T13:29:48.750Z"
     },
     {
       "chain": "arbitrum",
-      "status": "behind",
-      "through": "2026-12-11T22:11:00.000Z"
+      "status": "error",
+      "through": "2026-12-12T19:45:43.000Z",
+      "note": "HTTP 429 from arb1.arbitrum.io"
     },
     {
       "chain": "avalanche",
       "status": "ok",
-      "through": "2026-12-28T13:58:00.000Z"
+      "through": "2026-12-29T13:13:59.000Z"
     },
     {
       "chain": "op",
       "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "through": "2026-12-29T13:14:45.000Z"
     },
     {
       "chain": "polygon",
       "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "through": "2026-12-29T13:14:44.000Z"
     },
     {
       "chain": "unichain",
       "status": "ok",
-      "through": "2026-12-28T13:57:44.000Z"
+      "through": "2026-12-29T13:14:43.000Z"
     },
     {
       "chain": "linea",
       "status": "ok",
-      "through": "2026-12-28T13:55:01.000Z"
+      "through": "2026-12-29T13:12:17.000Z"
     },
     {
       "chain": "worldchain",
       "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "through": "2026-12-29T13:14:45.000Z"
     },
     {
       "chain": "ink",
       "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "through": "2026-12-29T13:14:44.000Z"
     },
     {
       "chain": "sonic",
       "status": "ok",
-      "through": "2026-12-28T14:03:40.000Z"
+      "through": "2026-12-29T13:14:31.000Z"
     },
     {
       "chain": "monad",
       "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "through": "2026-12-29T13:14:44.000Z"
     },
     {
       "chain": "sei",
       "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "through": "2026-12-29T13:14:44.000Z"
     },
     {
       "chain": "hyperevm",
       "status": "ok",
-      "through": "2026-12-28T13:57:46.000Z"
+      "through": "2026-12-29T13:14:44.000Z"
     },
     {
       "chain": "injective",
       "status": "ok",
-      "through": "2026-12-28T13:57:39.000Z"
+      "through": "2026-12-29T13:14:44.000Z"
     },
     {
       "chain": "cronos",
       "status": "ok",
-      "through": "2026-12-28T13:57:49.000Z"
+      "through": "2026-12-29T13:14:42.000Z"
     },
     {
       "chain": "plasma",
       "status": "ok",
-      "through": "2026-12-28T13:57:46.000Z"
+      "through": "2026-12-29T13:14:45.000Z"
     },
     {
       "chain": "plume",
       "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "through": "2026-12-29T13:14:44.000Z"
     },
     {
       "chain": "codex",
-      "status": "ok",
-      "through": "2026-12-28T13:57:45.000Z"
+      "status": "behind",
+      "through": "2026-12-29T11:07:29.000Z"
     },
     {
       "chain": "morph",
       "status": "ok",
-      "through": "2026-12-28T13:56:36.000Z"
+      "through": "2026-12-29T13:14:35.000Z"
     },
     {
       "chain": "edge",
       "status": "ok",
-      "through": "2026-12-28T12:08:15.000Z"
+      "through": "2026-12-29T11:25:41.000Z"
     },
     {
       "chain": "pharos",
       "status": "ok",
-      "through": "2026-12-28T13:57:48.000Z"
+      "through": "2026-12-29T13:15:07.000Z"
     },
     {
       "chain": "xdc",
       "status": "ok",
-      "through": "2026-12-28T13:58:08.000Z"
+      "through": "2026-12-29T13:16:12.000Z"
     },
     {
       "chain": "xlayer",
       "status": "ok",
-      "through": "2026-12-28T13:57:46.000Z"
+      "through": "2026-12-29T13:14:45.000Z"
     },
     {
       "chain": "stellar",
-      "status": "error",
-      "through": null,
-      "note": "HTTP 429 from rpc.lightsail.network"
+      "status": "ok",
+      "through": "2026-12-29T13:31:06.115Z"
     }
   ],
   "gaps": []
